@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Operações SQL: SELECT, INSERT, UPDATE e DELETE</title>
+    <link rel="stylesheet" href="../style/consculta.css">
+</head>
+<body>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="pagina02.html">Página 2</a></li>
+            <li><a href="pagina03.html">Página 3</a></li>
+            <li><a href="pagina04.html">Página 4</a></li>
+        </ul>
+    </nav>
+<div class="container">
+    <h1>Operações em SQL</h1>
+    <p>SQL (Structured Query Language) é a linguagem utilizada para interação com bancos de dados relacionais. A seguir, apresentamos as quatro operações principais: consulta, inserção, atualização e exclusão.</p>
+
+    <!-- SELECT -->
+    <div class="section">
+        <h2>1. Consulta de Dados (SELECT)</h2>
+        <p>O comando <strong>SELECT</strong> é utilizado para buscar dados dentro de uma tabela.</p>
+        <pre>
+SELECT * FROM clientes;
+SELECT nome, email FROM clientes WHERE cidade = 'São Paulo';
+        </pre>
+    </div>
+
+    <!-- INSERT -->
+    <div class="section">
+        <h2>2. Inserção de Dados (INSERT)</h2>
+        <p>O comando <strong>INSERT</strong> adiciona novos registros na tabela.</p>
+        <pre>
+INSERT INTO clientes (nome, email, cidade)
+VALUES ('Maria Silva', 'maria@gmail.com', 'Rio de Janeiro');
+        </pre>
+    </div>
+
+    <!-- UPDATE -->
+    <div class="section">
+        <h2>3. Atualização de Dados (UPDATE)</h2>
+        <p>O comando <strong>UPDATE</strong> altera informações de registros existentes.</p>
+        <pre>
+UPDATE clientes
+SET email = 'novoemail@gmail.com'
+WHERE id = 3;
+        </pre>
+    </div>
+
+    <!-- DELETE -->
+    <div class="section">
+        <h2>4. Exclusão de Dados (DELETE)</h2>
+        <p>O comando <strong>DELETE</strong> remove registros da tabela.</p>
+        <pre>
+DELETE FROM clientes WHERE id = 5;
+        </pre>
+    </div>
+
+</div>
+
+</body>
+</html>9

@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #e6f0ff;
+    color: #003366;
+}
+.img-banco {
+    max-width: 500px;
+    width: 50%;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(to right, #0059b3, #0073e6);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #003d80;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* Seções */
+main {
+    padding: 20px;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #0059b3;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.box h2 {
+    margin-top: 0;
+    color: #004a99;
+}
+
+.box h3 {
+    color: #0059b3;
+}
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #99c2ff;
+    text-align: center;
+}
+
+table th {
+    background: #cce0ff;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    background: #0059b3;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    margin-top: 30px;
+    border-top: 4px solid #003d80;
+}
